@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estúdio • Biblioteca de movimento</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1120px;padding:4vw 3vw;font:16px Arial,sans-serif;background:#101517;color:#f8f8f2}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+small,label{color:#a7bab9;font-size:13px;letter-spacing:.04em}h1{font-size:clamp(28px,4vw,52px);letter-spacing:-.045em;margin:12px 0 24px}
+button,select{font:inherit;background:#1e282b;border:1px solid #344449;border-radius:9px;color:inherit;padding:11px;cursor:pointer}
+button[aria-pressed=true],#play{background:#b4f46c;color:#101517}nav{justify-content:flex-start;margin:0 0 16px}
+main{container-type:inline-size;position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:16px;background:#172629;color:#f9fbf6}
+section,.plane{position:absolute;inset:0}section{overflow:hidden;background:radial-gradient(ellipse at 70% 20%,#264344,#142326 90%)}
+h2{position:absolute;margin:0;left:7%;top:10%;font-size:4.1cqw;letter-spacing:-.04em}
+svg{display:block;width:100%;height:100%}.tag{position:absolute;left:61%;top:36%;background:#b4f46c;color:#12211f;padding:.5cqw 1.1cqw;font:bold 2cqw Arial;border-radius:6px}
+#ball:before{content:"";position:absolute;width:3cqw;aspect-ratio:1;border-radius:50%;background:#ffb962;transform:translate(-50%,-50%)}
+#count{font-size:12cqw;color:#b4f46c;position:absolute;left:7%;top:31%;letter-spacing:-.06em}
+#bars{position:absolute;right:8%;top:34%;width:39%}i{display:block;height:4cqw;background:#6ed5cc;margin:1.6cqw 0;border-radius:.8cqw}
+i:first-child{background:#b4f46c}#cta{position:absolute;left:36%;top:46%;padding:2cqw 4cqw;background:#b4f46c;color:#102020;font:bold 3cqw Arial;border-radius:1cqw}
+#mouse svg{width:4%;height:auto}footer{margin:18px 0}input{flex:1;min-width:100px;accent-color:#b4f46c}output{font-variant-numeric:tabular-nums}p{color:#bfceca;line-height:1.5}
+</style>
+<header><small>EMPRESA &nbsp; / &nbsp; ESTÚDIO DE VÍDEO</small><label>Entrada do título <select id="style"></select></label></header>
+<h1>Biblioteca de movimento</h1>
+<nav id="nav"></nav>
+<main>
+<section><div class="plane" id="court">
+<svg viewBox="0 0 800 450"><g stroke="#84adac" stroke-width="2.5" fill="none"><path d="M120 130H680V395H120Z M307 130V395M493 130V395"/><path d="M400 120V405" stroke="white" stroke-width="5"/></g>
+<g fill="#6ed5cc"><circle cx="200" cy="320" r="16"/><circle cx="530" cy="213" r="16"/><circle cx="580" cy="335" r="16"/></g>
+<path id="path" stroke="#ffb962" stroke-width="4" fill="none" d="M200 320 Q365 5 530 213"/><path id="drop" stroke="#ffb962" stroke-width="4" fill="none" d="M530 213 L580 335"/></svg>
+<span class="tag">Contato</span><div id="ball" class="plane"></div></div><h2>01 &nbsp; Trajetória e câmera</h2></section>
+<section><h2>02 &nbsp; Escrita e diagrama</h2>
+<svg viewBox="0 0 800 450"><text id="word" x="240" y="235" font-size="116" font-style="italic" font-family="Georgia,serif" fill="#b4f46c">Ideia</text>
+<g class="lines" stroke="#6ed5cc" stroke-width="5" stroke-linecap="round" fill="none">
+<path d="M210 269 Q390 244 550 264"/><path d="M170 330H337m-18-14 18 14-18 14"/><path d="M470 330H637m-18-14 18 14-18 14"/></g>
+<g font-size="24" fill="white" text-anchor="middle"><text x="112" y="338">Passe</text><text x="402" y="338">Ajuste</text><text x="700" y="338">Ataque</text></g></svg></section>
+<section><h2>03 &nbsp; Indicadores</h2><b id="count"></b><div id="bars"><i></i><i></i><i></i></div><p style="position:absolute;left:7%;bottom:8%;font-size:2.1cqw">Dados fictícios para teste</p></section>
+<section><h2>04 &nbsp; Demonstração de produto</h2><div id="cta">Ver projeto</div>
+<div class="plane" id="mouse"><svg viewBox="0 0 32 42"><path stroke="#101517" stroke-width="2" fill="white" d="M2 2L29 23 17 24 23 36 17 39 11 26 2 35Z"/></svg></div></section>
+</main>
+<footer><button id="play">Reproduzir</button><input type="range" min="0" max="16" step=".01" value="0" aria-label="Posição em segundos"><output></output></footer>
+<p id="note"></p>
+<script src="../../kit/lousa/assets/gsap.min.js"></script>
+<script src="motion.js"></script>
+<script>
+const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
+const M=MotionEmpresa,S=M.segment,styleSelect=$('#style'),range=$('input'),play=$('#play');
+const notes=['O nome mantém seu tamanho durante a aproximação. A rota define o instante em que a bola chega ao contato.','Máscara sobre uma fonte local e setas SVG desenhadas em sequência. Ajuste os traços para cada palavra.','Contador em português e barras com valores editáveis. Escolha a entrada no menu acima.','O cursor e a indicação de clique usam a mesma marcação. Exemplo visual sem acesso a sites.'];
+M.styles.forEach(name=>styleSelect.add(new Option(name,name)));
+const ball=M.route($('#ball'),[{t:.3,x:.25,y:320/450},{t:2,x:530/800,y:213/450,arc:261.5/900,id:'ataque',type:'hit'},{t:2.6,x:580/800,y:335/450}]);
+const mouse=M.route($('#mouse'),[{t:12.5,x:.12,y:.86},{t:14.3,x:.53,y:.55,ease:true,type:'click',id:'abrir'}]);
+const scenes=all('section'), timeline=gsap.timeline({paused:true});
+let titles;
+function choose(){titles=all('h2').map((el,i)=>S(i*4,.65,M.enter(el,styleSelect.value)))}
+choose();
+const camera=M.camera($('#court'),[{at:.5,x:.648,y:.52,z:1.26},{at:2.7,x:.5,y:.5,z:1}],[$('.tag')]);
+const transitions=scenes.map((el,i)=>S(i*4,.37,M.transition(el,['fundir','cortina','iris','deslizar'][i])));
+M.mount(timeline,16,t=>{
+  const i=Math.min(3,Math.floor(t/4));
+  scenes.forEach((el,j)=>{el.hidden=j!==i&&!(j===i-1&&t<i*4+.37);if(!el.hidden){titles[j](t);if(j)transitions[j](t)}});
+  range.value=t;$('output').value=t.toFixed(2)+' / 16 s';
+  if($('#note').textContent!==notes[i]){
+    $('#note').textContent=notes[i];all('nav button').forEach((el,j)=>el.setAttribute('aria-pressed',i===j));
+  }
+},camera,ball.sample,mouse.sample,
+ S(.3,1.7,p=>{const u=1-p;$('#path').setAttribute('d','M200 320 Q'+(200+165*p)+' '+(320-315*p)+' '+(200+330*p)+' '+(320*u*u+10*u*p+213*p*p))}),S(2,.6,M.draw([$('#drop')])),
+ S(4.45,2,M.ink($('#word'),['M252 150L277 232L330 142','M377 201A27 29 0 1 1 376 198','M350 164L370 143L387 163','M418 141L396 237','M428 213L474 191Q434 164 428 215Q424 250 478 220','M500 179L487 236M506 154L509 151'],36)),
+ S(6.45,1.3,M.draw(all('.lines path'))),S(8.5,2.6,M.counter($('#count'),1280)),
+ S(8.6,2,M.bars(all('i'),[92,49,73])),S(12.5,.6,M.enter($('#cta'),'aproximar')),
+ S(14.3,.36,p=>$('#cta').style.scale=String(1-.06*Math.sin(p*Math.PI))));
+function pause(){timeline.pause();play.textContent='Reproduzir'}
+function jump(t){pause();timeline.seek(t)}
+;['Quadra','Lousa','Gráficos','Produto'].forEach((name,i)=>{
+ const b=document.createElement('button');b.textContent=name;b.onclick=()=>jump(i*4+.75);$('#nav').append(b);
+});
+range.oninput=()=>jump(+range.value);
+styleSelect.onchange=()=>{choose();jump(Math.floor(Math.min(15.99,+range.value)/4)*4+.25)};
+play.onclick=()=>{if(!timeline.paused())return pause();if(timeline.time()>=16)timeline.seek(0);timeline.play();play.textContent='Pausar'};
+timeline.eventCallback('onComplete',pause);
+$('#note').textContent='';jump(1.95);window.demo={timeline,events:[...ball.events,...mouse.events],jump};
+</script></html>

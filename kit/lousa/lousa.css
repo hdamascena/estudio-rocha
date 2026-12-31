@@ -1,0 +1,88 @@
+/* fontes (Titulo, Texto, Rotulo) e cores (:root) entram pelo build.mjs, a partir de marcas/<marca>/tema.json */
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--fundo)}
+body.v,body.v html{width:1080px;height:1920px}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden;background:var(--fundo);font-family:"Texto",sans-serif}
+.v #root{width:1080px;height:1920px}
+#fundo{position:absolute;inset:0;background:radial-gradient(circle at center,color-mix(in srgb,var(--claro) 7%,transparent) 2.5px,transparent 3px) 0 0/48px 48px,radial-gradient(ellipse at 36% 46%,var(--fundo-claro) 0,var(--fundo-medio) 52%,var(--fundo) 100%)}
+.cena{position:absolute;inset:0;z-index:2}
+.o0{opacity:0}
+
+/* corpo da lousa: dentro da zona segura (96 px nas laterais; y 176 a 866, acima da legenda que começa em ~890) */
+.corpo{position:absolute;left:96px;right:96px;top:176px;height:690px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px}
+.tt{font:800 74px/1 "Titulo";text-transform:uppercase;letter-spacing:.02em;color:var(--destaque);text-align:center}
+.tt:after{content:"";display:block;width:120px;height:8px;margin:14px auto 0;background:var(--medida);border-radius:4px}
+.k{padding:0 14px;margin:0 -14px;border-radius:12px;background-image:linear-gradient(var(--destaque),var(--destaque));background-repeat:no-repeat;background-size:0% 100%}
+.sub{font:500 50px/1.2 "Texto";color:var(--claro);text-align:center;max-width:1500px}
+
+/* titulo e destaque */
+.c-titulo h1{font:800 150px/1 "Titulo";text-transform:uppercase;color:var(--texto);text-align:center;max-width:1650px;letter-spacing:.01em}
+.c-titulo .sub{color:var(--suave)}
+.dst{font:800 168px/1.02 "Titulo";text-transform:uppercase;text-align:center;color:var(--texto);max-width:1550px}
+
+/* lista */
+.lista{display:flex;flex-direction:column;gap:22px;align-items:center}
+.it{display:flex;align-items:center;gap:26px;width:1180px;padding:16px 34px 12px 24px;border-radius:18px;border-left:10px solid transparent;color:var(--claro);opacity:.28}
+.it u{flex:none;width:56px;height:56px;border-radius:50%;background:var(--certo);color:#fff;text-decoration:none;font:800 34px/56px "Rotulo";text-align:center;transform:scale(0)}
+.it span{display:block}.it b{display:block;font:800 62px/1.05 "Titulo";text-transform:uppercase;letter-spacing:.02em;color:var(--texto)}
+.it small{display:block;margin-top:4px;font:500 36px/1.2 "Texto";color:var(--suave)}
+
+/* tabela */
+.tab{border-collapse:separate;border-spacing:0 8px;width:1500px}
+.tab th{padding:16px 28px 12px;background:var(--destaque);color:var(--fundo);font:800 40px/1 "Titulo";text-transform:uppercase;letter-spacing:.06em;text-align:left}
+.tab th:first-child{border-radius:14px 0 0 14px}.tab th:last-child{border-radius:0 14px 14px 0}
+.tab td{padding:20px 28px 16px;background:inherit;font:500 42px/1.2 "Texto";color:var(--texto);vertical-align:middle}
+.tab td:first-child{font:800 56px/1 "Titulo";text-transform:uppercase;letter-spacing:.02em;color:var(--medida);width:34%;border-radius:14px 0 0 14px}
+.tab td:last-child{border-radius:0 14px 14px 0}
+.tab .lin{opacity:.28;background:color-mix(in srgb,var(--fundo) 60%,transparent)}
+
+/* passos */
+.passos{display:flex;align-items:flex-start;justify-content:center}
+.ps{width:var(--sw);text-align:center}
+.ps .n{width:132px;height:132px;border-radius:50%;background:var(--destaque);color:var(--fundo);font:800 92px/136px "Titulo";margin:0 auto;box-shadow:0 8px 0 color-mix(in srgb,var(--fundo) 50%,transparent)}
+.ps .l{margin-top:22px;font:800 54px/1.05 "Titulo";text-transform:uppercase;color:var(--texto);letter-spacing:.02em}
+.ps .d{margin-top:10px;font:500 34px/1.25 "Texto";color:var(--suave)}
+.lig{flex:none;width:120px;height:132px;display:flex;align-items:center;justify-content:center;clip-path:inset(0 100% 0 0)}
+
+/* ciclo */
+.cic{width:996px;height:560px;overflow:visible}
+.cic .arc{fill:none;stroke-width:9;stroke-linecap:butt;stroke-dasharray:1;stroke-dashoffset:1}
+.cic .no rect{fill:var(--fundo);stroke:var(--destaque);stroke-width:6}
+.cic .no text{font:800 46px "Titulo";fill:var(--texto);text-transform:uppercase;letter-spacing:.03em}
+.cic .ce{font:800 78px "Titulo";fill:var(--destaque);letter-spacing:.04em;text-transform:uppercase}
+
+/* comparação */
+.cmp{display:flex;gap:56px;align-items:stretch}
+.col{width:800px;border-radius:24px;background:color-mix(in srgb,var(--fundo) 60%,transparent);border:4px solid var(--c);padding:28px 36px 24px}
+.ch{display:inline-block;margin-bottom:14px;padding:12px 24px 8px;border-radius:12px;background:var(--c);color:#fff;font:800 52px/1 "Titulo";text-transform:uppercase;letter-spacing:.04em}
+.ci{display:flex;gap:16px;padding:12px 0;font:500 44px/1.2 "Texto";color:var(--claro);opacity:.28}
+.ci.err:before{content:"✕";flex:none;color:#ff6b5e;font:800 44px/1.2 "Rotulo"}.ci.ok:before{content:"✓";flex:none;color:#3ddc84;font:800 44px/1.2 "Rotulo"}
+
+/* moldura (mesmo padrão do kit de vídeo): logo, selo de bloco, legenda, abertura e fecho */
+#logo{position:absolute;left:96px;top:60px;height:84px;z-index:9;padding-left:98px;padding-top:6px;font:800 38px/40px "Titulo";letter-spacing:.02em;color:var(--claro);text-transform:uppercase;background:url(assets/logo) left center/84px auto no-repeat}
+#logo b{display:block;color:var(--destaque)}
+#rodape{position:absolute;left:96px;bottom:64px;z-index:9;font:500 28px/1 "Texto";color:color-mix(in srgb,var(--claro) 60%,transparent);letter-spacing:.04em}
+#pontos{position:absolute;right:96px;bottom:68px;z-index:9;display:flex;gap:12px}
+#pontos i{display:block;width:16px;height:16px;border-radius:50%;background:var(--claro);opacity:.35}
+.selo{position:absolute;right:96px;top:72px;z-index:9;opacity:0;font:800 40px/1 "Titulo";letter-spacing:.03em;text-transform:uppercase;background:var(--destaque);color:var(--fundo);padding:12px 26px 12px}
+.cap{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;max-width:1100px;bottom:64px;padding:10px 30px 12px;border-radius:16px;background:color-mix(in srgb,var(--fundo) 80%,transparent);text-align:center;font:500 42px/1.2 "Texto";color:var(--claro);z-index:9;white-space:nowrap}
+.cap .w{display:inline-block;opacity:.62}
+.cap .k{padding:0 5px;margin:0 -3px;border-radius:8px}
+.capa{position:absolute;inset:0;z-index:20;text-align:center;color:var(--texto);background:radial-gradient(circle at center,color-mix(in srgb,var(--claro) 9%,transparent) 2.5px,transparent 3px) 0 0/48px 48px,var(--fundo)}
+.capa img{position:absolute;left:50%;margin-left:-165px;top:150px;width:330px;height:auto;opacity:0}
+.capa .nome{position:absolute;left:0;right:0;top:500px;font:800 104px/1.08 "Titulo";letter-spacing:.01em;text-transform:uppercase;white-space:nowrap;opacity:0}.capa .nome b{color:var(--destaque)}
+.capa .l2{position:absolute;left:0;right:0;top:660px;font:800 28px/1 "Rotulo";letter-spacing:.25em;color:var(--destaque-claro);opacity:0}
+.capa .l3{position:absolute;left:0;right:0;top:726px;opacity:0}.capa .l3 span{display:inline-block;font:800 54px/1 "Titulo";letter-spacing:.03em;background:var(--destaque);color:var(--fundo);padding:14px 34px 14px}
+
+/* vertical 1080x1920 (--vertical): mesma cenas.json, as lousas empilham */
+.v .corpo{left:56px;right:56px;top:260px;height:1150px;gap:44px}
+.v .tt{font-size:78px}
+.v .c-titulo h1{font-size:132px}.v .dst{font-size:150px}.v .sub{font-size:48px}
+.v .it{width:968px}.v .it b{font-size:58px}
+.v .tab{width:968px}.v .tab th,.v .tab td:first-child{font-size:40px}.v .tab td{font-size:36px;padding:16px 18px 12px}
+.v .passos{flex-direction:column;align-items:center}.v .lig{transform:rotate(90deg);margin:14px 0}
+.v .cic{width:1000px}.v .cic .no text{font-size:44px}
+.v .cmp{flex-direction:column;gap:30px}.v .col{width:968px}
+.v #logo{left:56px}.v .selo{right:56px}.v #rodape{left:56px;bottom:220px}.v #pontos{right:56px;bottom:224px}
+.v .cap{bottom:300px;max-width:960px;white-space:normal;font-size:46px}
+.v .capa img{top:420px}.v .capa .nome{top:780px;font-size:96px}.v .capa .l2{top:960px;font-size:28px}.v .capa .l3{top:1030px}.v .capa .l3 span{font-size:44px}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Folha da biblioteca visual</title>
+<style>
+@font-face{font-family:"Titulo";font-weight:800;src:url(../assets/fonts/barlow-condensed-latin-800-normal.woff2)}
+@font-face{font-family:"Texto";font-weight:500;src:url(../assets/fonts/barlow-latin-500-normal.woff2)}
+@font-face{font-family:"Rotulo";font-weight:800;src:url(../assets/fonts/montserrat-800.woff2)}
+body{margin:0}
+svg{display:block}
+</style>
+<script src="../assets/gsap.min.js"></script>
+</head>
+<body>
+<svg id="palco" width="1920" height="1080" viewBox="0 0 1920 1080"></svg>
+<script type="module">
+import * as V from "./lib-visual.mjs";
+await Promise.all(["800 30px Titulo", "500 30px Texto", "800 30px Rotulo"].map((f) => document.fonts.load(f)));
+const svg = document.getElementById("palco");
+const rotulo = (x, y, t) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Rotulo" font-weight="800" font-size="18" fill="${V.COR.claro}">${t}</text>`;
+const chao = (y) => `<rect x="0" y="${y}" width="1920" height="10" fill="${V.COR.piso}"/>`;
+
+const fila = (cfgs, y, prefixo, x0, passo) => cfgs.map((cfg, i) => ({ id: prefixo + i, cfg, x: x0 + i * passo, y }));
+const gente = [...fila(Object.values(V.ELENCO), 440, "e", 200, 300), ...fila(Array.from({ length: 6 }, (_, i) => V.pessoa(i + 1)), 860, "p", 200, 300)];
+const nomes = Object.keys(V.OBJETOS);
+const objetos = nomes.map((n, i) => {
+  const col = i % 14, lin = Math.floor(i / 14), x = 90 + col * 134, y = 938 + lin * 96;
+  const o = { tam: 60, id: "o" + i, texto: n === "chip" ? "chip" : "Oi", w: 180, h: 90, x1: -30, x2: 30 };
+  return `<g transform="translate(${x} ${y})">${V.OBJETOS[n](o)}</g>`;
+}).join("");
+
+svg.innerHTML = `<rect width="1920" height="1080" fill="${V.COR.fundo}"/>${chao(440)}${chao(860)}${objetos}` +
+  gente.map((g) => V.personagem({ ...g.cfg, id: g.id }) + rotulo(g.x, g.y + 34, g.cfg.rotulo)).join("");
+
+const R = Object.fromEntries(gente.map((g) => [g.id, V.rig(g.id, g.cfg, { x: g.x, y: g.y, escala: g.cfg.escala * 0.9 })]));
+const tl = gsap.timeline({ paused: true });
+V.andar(tl, R.p0, 0.4, { ate: 290 });
+V.acenar(tl, R.e0, 0.6, { dur: 2.4 });
+V.apontar(tl, R.e2, 1.2, { dur: 2.4 });
+tl.set({}, {}, 6);
+V.ligar(tl);
+window.__timelines = { main: tl };
+
+if (location.search.includes("conferir")) {
+  const rel = [];
+  for (const r of V.rigs()) {
+    for (const e of V.conferirVistas(r, 0, 6)) rel.push(`VISTA ${r.id}: ${e}`);
+    for (const e of V.conferirCorpo(r, 0, 6)) rel.push(`CORPO ${r.id} ${e.t0.toFixed(2)}-${e.t1.toFixed(2)} ${e.regra}: ${e.msg}`);
+  }
+  for (const e of V.conferirRostos(tl, { objetos: "#palco [id^='o']" })) rel.push(`${e.regra} ${e.t0.toFixed(2)}: ${e.msg}`);
+  rel.forEach((l) => console.error(l));
+  window.__conferencia = rel;
+}
+</script>
+</body>
+</html>

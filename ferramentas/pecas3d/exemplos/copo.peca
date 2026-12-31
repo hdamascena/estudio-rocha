@@ -1,0 +1,1 @@
+cilindro(0.04, 0.09) | corta(cilindro(0.035, 0.09) | move(0, 0, 0.01)) | cor("branco") | bisel(0.002)

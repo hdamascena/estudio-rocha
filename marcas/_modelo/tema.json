@@ -1,0 +1,25 @@
+{
+  "_leia": "Identidade usada pela lousa, pela capa e pelos shorts. Copie para marcas/<marca>/tema.json e mude só o que for da marca; o que faltar vem deste arquivo. Cores em #rrggbb. Logo e fontes: caminho a partir da pasta da marca.",
+  "nome": "Minha marca",
+  "sub": "",
+  "site": "",
+  "logo": "logo.svg",
+  "cores": {
+    "fundo": "#14171c",
+    "fundoMedio": "#20252e",
+    "fundoClaro": "#333a47",
+    "destaque": "#ff8a3d",
+    "destaqueClaro": "#ffb787",
+    "claro": "#f0ece4",
+    "suave": "#a9b0bd",
+    "medida": "#ffd400",
+    "erro": "#e5372b",
+    "certo": "#15a34a",
+    "texto": "#ffffff"
+  },
+  "fontes": {
+    "Titulo": "../../kit/lousa/assets/fonts/barlow-condensed-latin-800-normal.woff2",
+    "Texto": "../../kit/lousa/assets/fonts/barlow-latin-500-normal.woff2",
+    "Rotulo": "../../kit/lousa/assets/fonts/montserrat-800.woff2"
+  }
+}

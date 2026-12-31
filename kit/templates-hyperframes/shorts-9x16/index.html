@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shorts / Reels 9:16 - HyperFrames (Local)</title>
+  <script src="assets/lib/gsap.min.js"></script>
+  <style>
+    :root {
+      /* Substituir pelos tokens de marcas/<marca>/ficha.md antes de renderizar */
+      --marca-fundo: #09090b;
+      --marca-superficie: rgba(12, 12, 14, 0.86);
+      --marca-borda: rgba(255, 255, 255, 0.22);
+      --marca-texto: #ffffff;
+      --marca-destaque: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--marca-fundo);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    #root {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--marca-fundo);
+    }
+
+    /* Modo tela cheia (padrao) ou tela dividida (adicione class="split" no #root) */
+    #top-visual {
+      display: none;
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 50%;
+      z-index: 2;
+      overflow: hidden;
+      background: #141418;
+      border-bottom: 3px solid var(--marca-borda);
+    }
+
+    #camera-stage {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      transform-origin: 50% 38%;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    #root.split #top-visual { display: block; }
+    #root.split #camera-stage { top: 50%; height: 50%; }
+
+    #main-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    #overlays-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 10;
+      pointer-events: none;
+    }
+
+    /* Area segura vertical (longe dos botoes da direita e da barra inferior) */
+    #captions-layer {
+      position: absolute;
+      left: 8%;
+      right: 14%;
+      bottom: 22%;
+      display: flex;
+      justify-content: center;
+      z-index: 20;
+      pointer-events: none;
+    }
+
+    #root.split #captions-layer {
+      bottom: auto;
+      top: 50%;
+      transform: translateY(-50%);
+      right: 8%;
+    }
+
+    .caption-pill {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 14px;
+      background: var(--marca-superficie);
+      border: 1px solid var(--marca-borda);
+      color: var(--marca-texto);
+      font-size: 54px;
+      font-weight: 900;
+      line-height: 1.15;
+      text-align: center;
+      letter-spacing: -0.02em;
+      text-shadow: 0 4px 14px rgba(0, 0, 0, 0.65);
+    }
+
+    .caption-pill .hl {
+      color: var(--marca-destaque);
+      text-decoration: underline;
+      text-underline-offset: 6px;
+      text-decoration-thickness: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div
+    id="root"
+    data-composition-id="shorts-9x16"
+    data-width="1080"
+    data-height="1920"
+    data-fps="30"
+    data-duration="10"
+  >
+    <div id="top-visual" data-track-index="1" data-track-kind="graphics"></div>
+
+    <div id="camera-stage" data-track-index="0" data-track-kind="video">
+      <video
+        id="main-video"
+        class="clip"
+        src="assets/short_base.mp4"
+        data-start="0"
+        data-duration="10"
+        data-has-audio="true"
+        playsinline
+      ></video>
+    </div>
+
+    <div id="overlays-layer" data-track-index="2" data-track-kind="graphics"></div>
+    <div id="captions-layer" data-track-index="3" data-track-kind="captions"></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Punch-in leve para ritmo de retencao (ajustar aos tempos reais do corte)
+    tl.to("#camera-stage", { scale: 1.09, duration: 0.35, ease: "expo.out" }, 2.5)
+      .to("#camera-stage", { scale: 1.0, duration: 0.35, ease: "power3.inOut" }, 6.0);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["shorts-9x16"] = tl;
+  </script>
+</body>
+</html>

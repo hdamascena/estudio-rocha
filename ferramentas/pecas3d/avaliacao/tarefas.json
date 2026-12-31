@@ -1,0 +1,308 @@
+{
+ "nota": "Tarefas com resultado verificável (medidas calculadas à mão, não geradas pela própria ferramenta). 'reserva' = held-out: não use para ajustar a ferramenta, só para conferir se o ajuste não foi sob medida.",
+ "tarefas": [
+  {
+   "id": "flange",
+   "descricao": "chapa 4x2x0,4 m com furo de 0,5 m de raio (volume de referência calculado à mão)",
+   "codigo": "caixa(4, 2, 0.4) | corta(cilindro(0.5, 1)) | cor(\"metal\", metal=0.9, rugosidade=0.35)\n",
+   "esperado": {
+    "tamanho_m": [
+     [
+      4,
+      2,
+      0.4
+     ]
+    ],
+    "estanque": true,
+    "volume_m3": 2.887856
+   }
+  },
+  {
+   "id": "cone-treino",
+   "descricao": "cone de treino laranja de 0,30 m de base e 0,292 m de altura, sobre o chão",
+   "codigo": "laranja = \"#ff6a00\"\nbase = caixa(0.30, 0.30, 0.012) | cor(laranja)\ncorpo = cone(0.12, 0.025, 0.28) | move(0, 0, 0.146) | cor(laranja)\nune(base, corpo) | apoia() | bisel(0.004)\n",
+   "esperado": {
+    "tamanho_m": [
+     [
+      0.3,
+      0.3,
+      0.292
+     ]
+    ],
+    "estanque": true
+   }
+  },
+  {
+   "id": "poste-de-rede",
+   "descricao": "poste oco de 2,55 m sobre base de 0,40 m; a peça sai em uma peça só",
+   "codigo": "tubo = cilindro(0.05, 2.55, seg=32) | corta(cilindro(0.042, 2.60, seg=32)) | cor(\"metal\", metal=0.8, rugosidade=0.4)\nbase = caixa(0.40, 0.40, 0.03) | cor(\"preto\")\nune(tubo | move(0, 0, 1.275 + 0.015), base) | apoia()\n",
+   "esperado": {
+    "tamanho_m": [
+     [
+      0.4,
+      0.4,
+      2.58
+     ]
+    ],
+    "estanque": true,
+    "n_pecas": 1
+   }
+  },
+  {
+   "id": "banco-reservas",
+   "descricao": "banco de reservas de 2 m com duas pernas espelhadas, em uma peça",
+   "codigo": "assento = caixa(2.0, 0.35, 0.05) | move(0, 0, 0.45) | cor(\"madeira\")\nperna = caixa(0.05, 0.30, 0.45) | move(-0.9, 0, 0.225) | espelha(\"x\") | cor(\"preto\")\nune(assento, perna)\n",
+   "esperado": {
+    "tamanho_m": [
+     [
+      2.0,
+      0.35,
+      0.475
+     ]
+    ],
+    "estanque": true
+   }
+  },
+  {
+   "id": "repete",
+   "descricao": "cinco cubos de 0,1 m espaçados de 0,2 m",
+   "codigo": "caixa(0.1, 0.1, 0.1) | repete(5, 0.2)",
+   "esperado": {
+    "tamanho_m": [
+     [
+      0.9,
+      0.1,
+      0.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "gira",
+   "descricao": "caixa 1x2x3 girada 90 graus em X vira 1x3x2",
+   "codigo": "caixa(1, 2, 3) | gira(x=90)",
+   "esperado": {
+    "tamanho_m": [
+     [
+      1,
+      3,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "erro-argumentos",
+   "descricao": "falta um argumento: o erro mostra o uso correto",
+   "codigo": "caixa(1, 2)",
+   "esperado": {
+    "erro_contem": "Uso: caixa(x, y, z)"
+   }
+  },
+  {
+   "id": "erro-codigo-livre",
+   "descricao": "código fora da linguagem é recusado",
+   "codigo": "import os",
+   "esperado": {
+    "erro_contem": "só são aceitas"
+   }
+  },
+  {
+   "id": "erro-funcao",
+   "descricao": "função que não existe é recusada com a lista das válidas",
+   "codigo": "__import__('os')",
+   "esperado": {
+    "erro_contem": "função desconhecida"
+   }
+  },
+  {
+   "id": "erro-vazio",
+   "descricao": "corte que consome tudo avisa em vez de exportar peça vazia",
+   "codigo": "caixa(1, 1, 1) | corta(caixa(3, 3, 3))",
+   "esperado": {
+    "erro_contem": "ficou vazio"
+   }
+  },
+  {
+   "id": "copo",
+   "descricao": "copo oco de 8 cm de diâmetro e 9 cm de altura com bisel (reserva)",
+   "codigo": "cilindro(0.04, 0.09) | corta(cilindro(0.035, 0.09) | move(0, 0, 0.01)) | cor(\"branco\") | bisel(0.002)\n",
+   "esperado": {
+    "tamanho_m": [
+     [
+      0.08,
+      0.08,
+      0.09
+     ]
+    ],
+    "estanque": true
+   },
+   "reserva": true
+  },
+  {
+   "id": "cena-quadra",
+   "descricao": "piso, três linhas e bola como cinco objetos separados (reserva)",
+   "codigo": "piso = caixa(9, 9, 0.02) | move(0, 0, -0.01) | cor(\"madeira\")\nlinha = caixa(9, 0.05, 0.002) | move(0, 0, 0.001) | cor(\"branco\")\ncena(piso, linha, linha | move(0, 3, 0), linha | move(0, -4.5, 0), esfera(0.105) | apoia() | move(1, 1, 0) | cor(\"amarelo\"))\n",
+   "esperado": {
+    "n_pecas": 5,
+    "tamanho_m": [
+     [
+      9,
+      9,
+      0.02
+     ]
+    ],
+    "estanque": true
+   },
+   "reserva": true
+  },
+  {
+   "id": "casca-fechada",
+   "descricao": "caixa 1 m oca com parede de 0,1 m: volume = 1 - 0,8³",
+   "codigo": "caixa(1, 1, 1) | casca(0.1)",
+   "esperado": {
+    "tamanho_m": [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "estanque": true,
+    "volume_m3": 0.488
+   }
+  },
+  {
+   "id": "casca-aberta",
+   "descricao": "caixa 1 m aberta em cima, parede e fundo de 0,1 m: volume = 1 - 0,8x0,8x0,9",
+   "codigo": "caixa(1, 1, 1) | casca(0.1, aberta_topo=True)",
+   "esperado": {
+    "tamanho_m": [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "estanque": true,
+    "volume_m3": 0.424
+   }
+  },
+  {
+   "id": "revolucao-copo",
+   "descricao": "copo de 8 cm girado de um contorno, 64 lados (volume da forma de 64 lados calculado à mão)",
+   "codigo": "revolucao([(0, 0), (0.04, 0), (0.04, 0.09), (0.035, 0.09), (0.035, 0.01), (0, 0.01)], seg=64)",
+   "esperado": {
+    "tamanho_m": [
+     [
+      0.08,
+      0.08,
+      0.09
+     ]
+    ],
+    "estanque": true,
+    "volume_m3": 0.00014428
+   }
+  },
+  {
+   "id": "extruda-L",
+   "descricao": "peça em L (área 3 m²) esticada 0,5 m: volume 1,5",
+   "codigo": "extruda([(0, 0), (2, 0), (2, 1), (1, 1), (1, 2), (0, 2)], 0.5)",
+   "esperado": {
+    "tamanho_m": [
+     [
+      2,
+      2,
+      0.5
+     ]
+    ],
+    "estanque": true,
+    "volume_m3": 1.5
+   }
+  },
+  {
+   "id": "radial",
+   "descricao": "seis cubos de 0,1 m a 1 m do centro, de 60 em 60 graus",
+   "codigo": "caixa(0.1, 0.1, 0.1) | move(1, 0, 0) | radial(6)",
+   "esperado": {
+    "tamanho_m": [
+     [
+      2.1,
+      1.8686,
+      0.1
+     ]
+    ],
+    "tol": 0.002,
+    "estanque": true
+   }
+  },
+  {
+   "id": "unidades-mm",
+   "descricao": "script em milímetros sai em metros",
+   "codigo": "unidades(\"mm\")\ncaixa(100, 50, 20)",
+   "esperado": {
+    "tamanho_m": [
+     [
+      0.1,
+      0.05,
+      0.02
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bisel-topo",
+   "descricao": "bisel só no topo: tamanho não muda e a peça continua fechada",
+   "codigo": "caixa(1, 1, 1) | bisel(0.05, onde=\"topo\")",
+   "esperado": {
+    "tamanho_m": [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "estanque": true
+   }
+  },
+  {
+   "id": "erro-sugestao",
+   "descricao": "nome de função com erro de digitação sugere o certo",
+   "codigo": "caixaa(1, 1, 1)",
+   "esperado": {
+    "erro_contem": "Você quis dizer 'caixa'"
+   }
+  },
+  {
+   "id": "erro-cor-sugestao",
+   "descricao": "cor com nome quase certo sugere o certo",
+   "codigo": "caixa(1, 1, 1) | cor(\"vermelo\")",
+   "esperado": {
+    "erro_contem": "Você quis dizer 'vermelho'"
+   }
+  },
+  {
+   "id": "erro-malha-aberta",
+   "descricao": "superfície aberta é recusada por padrão (código de saída 3)",
+   "codigo": "plano(2, 1)",
+   "esperado": {
+    "erro_contem": "não é fechada"
+   }
+  },
+  {
+   "id": "plano-aberta-ok",
+   "descricao": "com a opção explícita, a superfície sai",
+   "codigo": "plano(2, 1)",
+   "esperado": {
+    "tamanho_m": [
+     [
+      2,
+      1,
+      0
+     ]
+    ]
+   },
+   "aberta_ok": true
+  }
+ ]
+}

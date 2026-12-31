@@ -1,0 +1,18 @@
+{
+  "video": {"cod": "EXEMPLO", "trilha": "PRIMEIRO VÍDEO", "titulo": "Como fazer um café melhor"},
+  "cenas": [
+    {"tipo": "titulo", "titulo": "Um café *melhor* em casa", "sub": "Sem comprar nada novo", "em": "melhor"},
+    {"tipo": "lista", "selo": "1 · O que importa", "titulo": "Três coisas mudam o gosto", "itens": [
+      {"txt": "A água", "det": "quente, sem ferver", "em": "água"},
+      {"txt": "A moagem", "det": "média, no coador de papel", "em": "moagem"},
+      {"txt": "O tempo", "det": "cerca de três minutos", "em": "tempo"}]},
+    {"tipo": "passos", "selo": "2 · Na prática", "titulo": "Passo a passo", "passos": [
+      {"txt": "Molhe", "det": "o filtro", "em": "molhe"},
+      {"txt": "Espere", "det": "o pó inchar", "em": "espere"},
+      {"txt": "Despeje", "det": "devagar", "em": "despeje"}]},
+    {"tipo": "comparacao", "selo": "3 · Compare", "titulo": "Com pressa e com calma",
+      "esquerda": {"rotulo": "Com pressa", "tom": "err", "itens": [{"txt": "sai amargo", "em": "amargo"}]},
+      "direita": {"rotulo": "Com calma", "tom": "ok", "itens": [{"txt": "sai doce", "em": "doce"}]}},
+    {"tipo": "destaque", "antes": "Guarde isto:", "texto": "Água *sem ferver*", "em": "ferver"}
+  ]
+}

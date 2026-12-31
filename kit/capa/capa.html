@@ -1,0 +1,32 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Capa do vídeo num arquivo só: 16:9 (YouTube), 9:16 (Shorts e Reels) e 4:5 (feed). Gere com `node shot.mjs`.
+     Cores, fontes e logo vêm do tema da marca (/tema.css e /logo, servidos pelo shot.mjs). Troque os textos e a .arte: a arte é o sujeito
+     da capa (foto autorizada, quadro do vídeo ou desenho) e ocupa de 40 a 60% do quadro. Título: 2 a 4 palavras, uma em <em>. -->
+<link rel="stylesheet" href="tema.css">
+<style>
+*{margin:0;box-sizing:border-box}
+html,body{width:100vw;height:100vh;overflow:hidden}
+body{background:var(--fundo);color:var(--texto);font-family:Texto,sans-serif;position:relative}
+.arte{position:absolute;right:0;top:0;bottom:0;width:52%;background:var(--destaque);clip-path:polygon(16% 0,100% 0,100% 100%,0 100%);display:grid;place-items:center;overflow:hidden}
+.arte img,.arte svg{width:100%;height:100%;object-fit:cover}
+.txt{position:absolute;left:4.5vw;top:0;bottom:0;width:48%;display:flex;flex-direction:column;justify-content:center;gap:3vh;align-items:flex-start}
+.chip{background:var(--destaque);color:var(--fundo);font-family:Rotulo,sans-serif;font-weight:800;font-size:2.4vw;padding:.5vw 1.6vw;border-radius:.7vw}
+h1{font-family:Titulo,sans-serif;font-weight:400;font-size:9.4vw;line-height:.92;text-transform:uppercase;text-wrap:balance}
+h1 em{font-style:normal;color:var(--destaque);display:block}
+.logo{position:absolute;left:4.5vw;top:5vh;height:9vh}
+@media (max-aspect-ratio:1/1){
+  .arte{left:0;width:100%;top:auto;height:52%;clip-path:polygon(0 12%,100% 0,100% 100%,0 100%)}
+  .txt{left:7vw;right:7vw;width:auto;top:14vh;bottom:52%;justify-content:flex-start;gap:2vh}
+  .chip{font-size:4.4vw;padding:1vw 3vw;border-radius:1.4vw}
+  h1{font-size:19vw}
+  .logo{left:7vw;top:5vh;height:6vh}
+}
+@media (max-aspect-ratio:1/1) and (min-aspect-ratio:3/4){.txt{top:15vh}h1{font-size:15vw}.arte{height:46%}}
+</style></head><body>
+<div class="arte">
+  <!-- troque por <img src="arte.png" alt=""> ou por um SVG próprio -->
+  <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><circle cx="54" cy="52" r="27" fill="var(--fundo)"/><path d="M46 39 L70 52 L46 65 Z" fill="var(--claro)"/></svg>
+</div>
+<img class="logo" src="logo" alt="">
+<div class="txt"><span class="chip">SÉRIE · 01</span><h1>O erro que<em>ninguém vê</em></h1></div>
+</body></html>

@@ -1,0 +1,1 @@
+caixa(4, 2, 0.4) | corta(cilindro(0.5, 1)) | cor("metal", metal=0.9, rugosidade=0.35)

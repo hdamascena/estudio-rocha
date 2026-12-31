@@ -1,0 +1,3 @@
+tubo = cilindro(0.05, 2.55, seg=32) | corta(cilindro(0.042, 2.60, seg=32)) | cor("metal", metal=0.8, rugosidade=0.4)
+base = caixa(0.40, 0.40, 0.03) | cor("preto")
+une(tubo | move(0, 0, 1.275 + 0.015), base) | apoia()

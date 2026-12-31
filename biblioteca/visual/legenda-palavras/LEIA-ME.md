@@ -1,0 +1,2 @@
+# Legenda por palavras-chave (short vertical)
+`criarLegenda(palavras, { cortes, silencios })` recebe as palavras de `midia/tempos.json` e devolve os grupos (`grupos`) e o estado em cada instante (`em(t)`). Copie `legenda.mjs` para o projeto e desenhe com a fonte e as cores da marca. Posição e tamanho estão em `LEG` (feitos para 1080x1920). A regra de estilo está em `.claude/skills/direcao-de-video/referencias/legenda-de-short.md`.

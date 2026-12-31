@@ -1,0 +1,4 @@
+laranja = "#ff6a00"
+base = caixa(0.30, 0.30, 0.012) | cor(laranja)
+corpo = cone(0.12, 0.025, 0.28) | move(0, 0, 0.146) | cor(laranja)
+une(base, corpo) | apoia() | bisel(0.004)

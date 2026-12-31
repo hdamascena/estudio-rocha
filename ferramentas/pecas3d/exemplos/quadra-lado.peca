@@ -1,0 +1,3 @@
+piso = caixa(9, 9, 0.02) | move(0, 0, -0.01) | cor("madeira")
+linha = caixa(9, 0.05, 0.002) | move(0, 0, 0.001) | cor("branco")
+cena(piso, linha, linha | move(0, 3, 0), linha | move(0, -4.5, 0), esfera(0.105) | apoia() | move(1, 1, 0) | cor("amarelo"))

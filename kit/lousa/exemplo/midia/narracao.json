@@ -1,0 +1,14 @@
+{
+  "abertura": 2.5,
+  "lead_voz": 0.3,
+  "fechamento": 4.0,
+  "respiro_min": 0.3,
+  "max_linha": 34,
+  "cenas": [
+    {"trechos": ["Dá para fazer um café melhor em casa hoje."]},
+    {"trechos": ["Três coisas mudam o gosto: a água, a moagem e o tempo."]},
+    {"trechos": ["Primeiro molhe o filtro. Depois espere o pó inchar. E então despeje devagar."]},
+    {"trechos": ["Com pressa, sai amargo. Com calma, sai doce."]},
+    {"trechos": ["E a água fica no ponto antes de ferver."]}
+  ]
+}

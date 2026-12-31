@@ -1,0 +1,15 @@
+{
+  "motor": "edge-tts",
+  "voz": "pt-BR-FranciscaNeural",
+  "rate": "+8%",
+  "pitch": "+2Hz",
+  "voice_id": "",
+  "modelo": "eleven_v4",
+  "ajustes": {
+    "stability": 0.12,
+    "similarity_boost": 0.8
+  },
+  "continuidade": true,
+  "f0_hz": null,
+  "observacao": "Voz padrão do studio, lida por narracao.py, trivia-plano.py e checar-roteiro.py. motor edge-tts é grátis e vale já; para voz da ElevenLabs troque motor por elevenlabs e preencha voice_id (python ferramentas/elevenlabs_conta.py vozes). ajustes, modelo e continuidade só valem para a ElevenLabs. f0_hz: [mínimo, máximo] em Hz da voz aprovada, para acusar voz trocada. A fala sai em tomadas corridas (campo tomadas do narracao.json), nunca cena a cena."
+}

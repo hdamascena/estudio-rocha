@@ -1,0 +1,12 @@
+{
+ "brand":"laboratorio","duration":12,"fps":30,
+ "colors":["#102122","#f5f9ed","#b4f46c"],
+ "scenes":[
+ {"start":0,"end":3,"style":"subir","transition":"fundir","subject":"Processo","hook":"Como organizar o pedido?","title":"Um pedido em três etapas","kind":"fluxo","items":["Recebe","Separa","Entrega"],"motion":[0.4,1.3,2]},
+ {"start":3,"end":6,"style":"impacto","transition":"cortina","subject":"Dados","title":"Vendas por mês","kind":"barras","items":["Março","Abril","Maio"],"values":[60,90,120],"motion":[3.5,4.4,5.1]},
+ {"start":6,"end":9,"style":"aproximar","transition":"iris","subject":"Câmera","title":"Demonstração de produto","kind":"produto","items":["Ver projeto"],"motion":[6.6,7.8,8.3],
+ "camera":[{"at":6.5,"x":0.52,"y":0.58,"z":1.22},{"at":8.2,"x":0.5,"y":0.5,"z":1}],
+ "route":[{"t":6.4,"x":0.1,"y":0.85},{"t":7.8,"x":0.53,"y":0.58,"type":"click","id":"abrir","ease":true}]},
+ {"start":9,"end":12,"style":"lateral","transition":"deslizar","subject":"Resumo","title":"Total do trimestre","kind":"contador","value":270,"motion":[9.5,10.7,11.3]}
+ ],"events":[]
+}

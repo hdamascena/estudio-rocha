@@ -1,0 +1,91 @@
+# Créditos dos sons
+
+Todos em CC0 1.0 (domínio público): uso comercial livre, sem atribuição obrigatória. Som novo entra aqui com origem e licença antes de ir para um vídeo.
+
+- sfx-fs-ballbounce-e2cf.mp3: "Ball bouncing sfx.mp3" de Rinus_Marais | CC0 1.0 | https://freesound.org/people/Rinus_Marais/sounds/655470
+- sfx-fs-basketball-9c49.mp3: "basketball.wav" de reedhos | CC0 1.0 | https://freesound.org/people/reedhos/sounds/244348
+- sfx-fs-basketball-bounce-7285.mp3: "Basketball bounce.WAV" de cribbler | CC0 1.0 | https://freesound.org/people/cribbler/sounds/396308
+- sfx-fs-basketball3-a6e0.mp3: "Basketball 3" de zmobie | CC0 1.0 | https://freesound.org/people/zmobie/sounds/319785
+- sfx-fs-click-ui-a1ad.mp3: "UI Series: Another basic click" de brandondelehoy | CC0 1.0 | https://freesound.org/people/brandondelehoy/sounds/333429
+- sfx-fs-cloth-1cd2.mp3: "Jacket/Cloth Rustle 2" de brandondelehoy | CC0 1.0 | https://freesound.org/people/brandondelehoy/sounds/494790
+- sfx-fs-cloth-ef83.mp3: "Jacket/Cloth Rustle 1" de brandondelehoy | CC0 1.0 | https://freesound.org/people/brandondelehoy/sounds/494791
+- sfx-fs-cloth-feeb.mp3: "Jacket/Cloth Rustle 4" de brandondelehoy | CC0 1.0 | https://freesound.org/people/brandondelehoy/sounds/494788
+- sfx-fs-gymsounds-e341.mp3: "Gym Sounds_01.mp3" de 121053699 | CC0 1.0 | https://freesound.org/people/121053699/sounds/467995
+- sfx-fs-pop-ui-bop-241f.mp3: "bop sound effect button" de Troube | CC0 1.0 | https://freesound.org/people/Troube/sounds/686542
+- sfx-fs-pop-ui-bubble-57fc.mp3: "The Best Bubble Pop Sound For Game and UI" de el_boss | CC0 1.0 | https://freesound.org/people/el_boss/sounds/669918
+- sfx-fs-pop-ui-hollow-2485.mp3: "UI Series: Hollow pop" de brandondelehoy | CC0 1.0 | https://freesound.org/people/brandondelehoy/sounds/333428
+- sfx-fs-slap-clean-147b.mp3: "Slap 2 (clean)" de peridactyloptrix | CC0 1.0 | https://freesound.org/people/peridactyloptrix/sounds/209764
+- sfx-fs-volleyball-78be.mp3: "Volleyball.wav" de 13FPanska_Marval_Lukas | CC0 1.0 | https://freesound.org/people/13FPanska_Marval_Lukas/sounds/379337
+- sfx-fs-whoosh-34ba.mp3: "Whoosh #1" de Kinoton | CC0 1.0 | https://freesound.org/people/Kinoton/sounds/427823
+- sfx-fs-whoosh-b7ae.mp3: "Swipe Whoosh" de qubodup | CC0 1.0 | https://freesound.org/people/qubodup/sounds/60007
+- sfx-os-apito-1.mp3: "Perc_WhistleRef_lo" de LudwigMueller | CC0 1.0 | https://freesound.org/people/LudwigMueller/sounds/548549
+- sfx-os-apito-2.mp3: "Perc_WhistleRef_hi" de LudwigMueller | CC0 1.0 | https://freesound.org/people/LudwigMueller/sounds/548548
+- sfx-os-erro-1.mp3: "Wrong Answer" de -Andreas | CC0 1.0 | https://freesound.org/people/-Andreas/sounds/648462
+- sfx-os-erro-2.mp3: "buzzer2.wav" de hypocore | CC0 1.0 | https://freesound.org/people/hypocore/sounds/164089
+- sfx-os-erro-3.mp3: "buzzer.wav" de hypocore | CC0 1.0 | https://freesound.org/people/hypocore/sounds/164090
+- sfx-os-erro-4.mp3: "droplet_bad.mp3" de willy_ineedthatapp_com | CC0 1.0 | https://freesound.org/people/willy_ineedthatapp_com/sounds/167328
+- sfx-os-erro-5.mp3: "buzzer.mp3" de Loyalty_Freak_Music | CC0 1.0 | https://freesound.org/people/Loyalty_Freak_Music/sounds/407466
+- sfx-os-whoosh-1.mp3: "Swipe Whoosh" de qubodup | CC0 1.0 | https://freesound.org/people/qubodup/sounds/60007
+- sfx-os-whoosh-2.mp3: "13th Whoosh Swing Sound" de qubodup | CC0 1.0 | https://freesound.org/people/qubodup/sounds/60000
+- sfx-os-whoosh-3.mp3: "Whoosh #1" de Kinoton | CC0 1.0 | https://freesound.org/people/Kinoton/sounds/427823
+- sfx-os-whoosh-4.mp3: "Little Whoosh 3" de ch_ase | CC0 1.0 | https://freesound.org/people/ch_ase/sounds/423798
+- sfx-v3-acerto-1.mp3: "ding.wav" de mark205 | CC0 1.0 | https://freesound.org/people/mark205/sounds/580649
+- sfx-v3-acerto-2.mp3: "Quiz Gameshow Correct Ping 14..mp3" de craigscottuk | CC0 1.0 | https://freesound.org/people/craigscottuk/sounds/644963
+- sfx-v3-amb-ginasio-1.mp3: "Empty Gymnasium" de tvilgiat | CC0 1.0 | https://freesound.org/people/tvilgiat/sounds/472652
+- sfx-v3-amb-ginasio-2.mp3: "Volleyball ambience.mp3" de Rinus_Marais | CC0 1.0 | https://freesound.org/people/Rinus_Marais/sounds/655469
+- sfx-v3-amb-ginasio-3.mp3: "Crowd Ambience" de FlatHill | CC0 1.0 | https://freesound.org/people/FlatHill/sounds/324757
+- sfx-v3-apito-1.mp3: "Referee whistle sound.wav" de Rosa-Orenes256 | CC0 1.0 | https://freesound.org/people/Rosa-Orenes256/sounds/538422
+- sfx-v3-apito-2.mp3: "buzzer et sifflet volleyball.wav" de Naïma | CC0 1.0 | https://freesound.org/people/Na%C3%AFma/sounds/510029
+- sfx-v3-apito.mp3: "Referee whistle sound.wav" de Rosa-Orenes256 | CC0 1.0 | https://freesound.org/people/Rosa-Orenes256/sounds/538422
+- sfx-v3-aplauso-1.mp3: "Applause 2.WAV" de Sandermotions | CC0 1.0 | https://freesound.org/people/Sandermotions/sounds/277021
+- sfx-v3-aplauso-2.mp3: "Applause 4.WAV" de Sandermotions | CC0 1.0 | https://freesound.org/people/Sandermotions/sounds/277019
+- sfx-v3-bola-quadra-1.mp3: "Volleyball.wav" de 13FPanska_Marval_Lukas | CC0 1.0 | https://freesound.org/people/13FPanska_Marval_Lukas/sounds/379337
+- sfx-v3-bola-quique.mp3: "Ball bouncing sfx.mp3" de Rinus_Marais | CC0 1.0 | https://freesound.org/people/Rinus_Marais/sounds/655470
+- sfx-v3-bola-toque-limpo.wav: "Volleyball.wav" de 13FPanska_Marval_Lukas | CC0 1.0 | https://freesound.org/people/13FPanska_Marval_Lukas/sounds/379337
+- sfx-v3-bola-toque.mp3: "Volleyball.wav" de 13FPanska_Marval_Lukas | CC0 1.0 | https://freesound.org/people/13FPanska_Marval_Lukas/sounds/379337
+- sfx-v3-carimbo-1.mp3: "Stamp" de kermite607 | CC0 1.0 | https://freesound.org/people/kermite607/sounds/362624
+- sfx-v3-click-ui-1.mp3: "UI click" de Ranner | CC0 1.0 | https://freesound.org/people/Ranner/sounds/488534
+- sfx-v3-click-ui-3.mp3: "Soft UI Button Click" de Jummit | CC0 1.0 | https://freesound.org/people/Jummit/sounds/528561
+- sfx-v3-click-ui-4.mp3: "Button click" de rolandseer | CC0 1.0 | https://freesound.org/people/rolandseer/sounds/489008
+- sfx-v3-dedos-impacto.mp3: "knuckles cracking3.wav" de Reitanna | CC0 1.0 | https://freesound.org/people/Reitanna/sounds/217758
+- sfx-v3-ding-2.mp3: "bell ding 1.wav" de 5ro4 | CC0 1.0 | https://freesound.org/people/5ro4/sounds/611113
+- sfx-v3-ding.mp3: "Ding 1" de greenvwbeetle | CC0 1.0 | https://freesound.org/people/greenvwbeetle/sounds/241288
+- sfx-v3-erro-suave-1.mp3: "Beep_Soft_1.wav" de JonnyRuss01 | CC0 1.0 | https://freesound.org/people/JonnyRuss01/sounds/478190
+- sfx-v3-erro-suave-2.mp3: "droplet_bad.mp3" de willy_ineedthatapp_com | CC0 1.0 | https://freesound.org/people/willy_ineedthatapp_com/sounds/167328
+- sfx-v3-erro.mp3: "Wrong Answer Buzzer" de -Andreas | CC0 1.0 | https://freesound.org/people/-Andreas/sounds/650842
+- sfx-v3-janela-ping.mp3: "Small Bell" de steffcaffrey | CC0 1.0 | https://freesound.org/people/steffcaffrey/sounds/452371
+- sfx-v3-pop-ui-1.mp3: "UI Series: Hollow pop" de brandondelehoy | CC0 1.0 | https://freesound.org/people/brandondelehoy/sounds/333428
+- sfx-v3-pop-ui-2.mp3: "The Best Bubble Pop Sound For Game and UI" de el_boss | CC0 1.0 | https://freesound.org/people/el_boss/sounds/669918
+- sfx-v3-pop-ui-3.mp3: "Bubble Pop" de Mafon2 | CC0 1.0 | https://freesound.org/people/Mafon2/sounds/253956
+- sfx-v3-quique-quadra-2.mp3: "Basketball Bounce" de vhschool2019 | CC0 1.0 | https://freesound.org/people/vhschool2019/sounds/716925
+- sfx-v3-quique-quadra-3.mp3: "Basketball bounce.WAV" de cribbler | CC0 1.0 | https://freesound.org/people/cribbler/sounds/396308
+- sfx-v3-quique-quadra-5.mp3: "Ball bouncing sfx.mp3" de Rinus_Marais | CC0 1.0 | https://freesound.org/people/Rinus_Marais/sounds/655470
+- sfx-v3-riser-1.mp3: "Riser" de Rizzard | CC0 1.0 | https://freesound.org/people/Rizzard/sounds/561207
+- sfx-v3-riser-2.mp3: "reversed riser .wav" de NOTOTO84 | CC0 1.0 | https://freesound.org/people/NOTOTO84/sounds/275512
+- sfx-v3-sparkle-1.mp3: "Sparkling Star 01.wav" de MATRIXXX_ | CC0 1.0 | https://freesound.org/people/MATRIXXX_/sounds/462095
+- sfx-v3-sparkle-2.mp3: "Sparkle" de nomiqbomi | CC0 1.0 | https://freesound.org/people/nomiqbomi/sounds/578803
+- sfx-v3-sparkle-3.mp3: "Sparkling Star 04.wav" de MATRIXXX_ | CC0 1.0 | https://freesound.org/people/MATRIXXX_/sounds/462092
+- sfx-v3-swipe-1.mp3: "Swipe Whoosh" de qubodup | CC0 1.0 | https://freesound.org/people/qubodup/sounds/60007
+- sfx-v3-swipe-2.mp3: "Throw/Swipe" de mrickey13 | CC0 1.0 | https://freesound.org/people/mrickey13/sounds/515625
+- sfx-v3-tenis-freada.mp3: "30 Sneaker Squeaks.wav" de adegenerate | CC0 1.0 | https://freesound.org/people/adegenerate/sounds/71224
+- sfx-v3-tenis-ginasio-3.mp3: "Rubber Shoe Squeak.wav" de baidonovan | CC0 1.0 | https://freesound.org/people/baidonovan/sounds/187343
+- sfx-v3-tenis-passo.mp3: "30 Sneaker Squeaks.wav" de adegenerate | CC0 1.0 | https://freesound.org/people/adegenerate/sounds/71224
+- sfx-v3-tick-contagem-1.mp3: "countdown-click.wav" de Troube | CC0 1.0 | https://freesound.org/people/Troube/sounds/631547
+- sfx-v3-torcida-1.mp3: "Crowd Cheering" de SoundsExciting | CC0 1.0 | https://freesound.org/people/SoundsExciting/sounds/365132
+- sfx-v3-torcida-2.mp3: "Medium crowd cheering 02" de misjoc | CC0 1.0 | https://freesound.org/people/misjoc/sounds/400586
+- sfx-v3-torcida-3.mp3: "Short Crowd Cheer 2.flac" de qubodup | CC0 1.0 | https://freesound.org/people/qubodup/sounds/182572
+- sfx-v3-torcida-4.mp3: "Crowd Cheering and Applause" de Ev-Dawg | CC0 1.0 | https://freesound.org/people/Ev-Dawg/sounds/360620
+- sfx-v3-torcida.mp3: "Medium crowd cheering 02" de misjoc | CC0 1.0 | https://freesound.org/people/misjoc/sounds/400586
+- sfx-v3-transicao-2.mp3: "Wet Transition" de Electroviolence | CC0 1.0 | https://freesound.org/people/Electroviolence/sounds/234533
+- sfx-v3-transicao-3.mp3: "Short Flashback Transition" de SoshJam | CC0 1.0 | https://freesound.org/people/SoshJam/sounds/582411
+- sfx-v3-whoosh-curto-1.mp3: "Swosh swoosh whoosh air sound, free, high quality" de qubodup | CC0 1.0 | https://freesound.org/people/qubodup/sounds/60026
+- sfx-v3-whoosh-curto-2.mp3: "Little Whoosh 3" de ch_ase | CC0 1.0 | https://freesound.org/people/ch_ase/sounds/423798
+- sfx-v3-whoosh-curto-3.mp3: "hi speed electronic whoosh 1.wav" de martian | CC0 1.0 | https://freesound.org/people/martian/sounds/19307
+- sfx-v3-whoosh-longo-2.mp3: "Whoosh_Simple_ER_SFX_1.wav" de Alex_hears_things | CC0 1.0 | https://freesound.org/people/Alex_hears_things/sounds/521044
+- sfx-v3-whoosh-longo-3.mp3: "Whoosh_Simple_ER_SFX_4.wav" de Alex_hears_things | CC0 1.0 | https://freesound.org/people/Alex_hears_things/sounds/521047
+- sfx-v3-whoosh.mp3: "Swosh swoosh whoosh air sound, free, high quality" de qubodup | CC0 1.0 | https://freesound.org/people/qubodup/sounds/60026
+- sfx-v4-mola-1.mp3: "Springy Bounce" de EagleStealthTeam | CC0 1.0 | https://freesound.org/people/EagleStealthTeam/sounds/238866
+- sfx-v4-mola-2.mp3: "Funny Boing" de se2001 | CC0 1.0 | https://freesound.org/people/se2001/sounds/543641
+- trilha-v5-montage-110bpm.mp3: "montage.wav" de wi-photos | CC0 1.0 | https://freesound.org/people/wi-photos/sounds/484609
+- trilha-v5-pollie-soft-95bpm.mp3: "04 pollie soft.mp3" de summonhue | CC0 1.0 | https://freesound.org/people/summonhue/sounds/21685
+- trilha-v5-upbeat-loop-125bpm.mp3: "Upbeat loop" de mistermender | CC0 1.0 | https://freesound.org/people/mistermender/sounds/512340

@@ -1,0 +1,22 @@
+# segredos
+.env
+.env.*
+# instalado por instalar.py ou baixado à parte
+licenca-aceita.txt
+ferramentas/.venv/
+ferramentas/modelos/
+ferramentas/fontes/
+node_modules/
+__pycache__/
+# trabalho de cada pessoa: pesado ou particular
+projetos/*
+!projetos/.gitkeep
+referencias/estudos/*
+!referencias/estudos/.gitkeep
+marcas/*/autorizacoes.md
+!marcas/_modelo/autorizacoes.md
+.old/
+kit/pendente/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

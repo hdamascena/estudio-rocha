@@ -1,0 +1,649 @@
+{
+  "observacao": "Emoções para narração e trilha. voz.ajustes vale para ElevenLabs eleven_v4 (só stability e similarity_boost; stability baixa = mais expressiva e variável, alta = mais uniforme). A emoção também vem do texto: pontuação, tamanho da frase e vocabulário (voz.texto). trilha: modo, andamento (BPM), brilho (kHz do centroide) e termos de busca (inglês, para os filtros das bibliotecas). mix: queda da trilha sob a voz (ducking) e corte de médios que disputam com a fala. Os valores são ponto de partida: valide de ouvido com uma amostra curta. ritmo.fator_voz: velocidade da fala (atempo, sem mudar o tom) aplicada pelo narracao.py; medido na amostra de cada emoção (a calma saiu a 6,1 sílabas/s e a séria a 6,9, contra alvos de 4,7 e 4,5), valores limitados a 0,85 a 1,0 para soar natural; o resto do ajuste fica por conta do andamento da trilha (preparar-trilha.py, até 8%). Emoções negativas e a empática (2026-11-29, pedido do usuário: 'tristes, frustrado e outras para melhor ambientação' e 'empatia'): frustrada, triste, tensa, desanimada, empatica, reflexiva e superacao. Use as negativas em trecho curto e feche com superação ou empatia; vídeo inteiro em tom menor soa como suspense. 2026-11-29: usuário achou as amostras 'um pouco lentas demais'; fator_voz subiu cerca de 8% (calma 0,93, acolhedora 0,93, triste 0,92) e a trilha passou a mirar o terço alto da faixa de andamento. 2026-11-29 (usuário: 'a fala parecia arrastada, de bêbado'): fator_voz voltou a 1,0 em todas as emoções. Desacelerar a voz com atempo abaixo de 0,95 soa arrastado e embriagado; o ritmo da emoção sai do texto (frases, pausas, pontuação) e a trilha acompanha a voz (andamento igual ao pulso da fala ou à metade dele).",
+  "base_voz": {
+    "nota_media": "ré (D3, ~145 Hz)",
+    "faixa_hz": [
+      100,
+      225
+    ],
+    "silabas_por_s": 5.4,
+    "palavras_por_s": 2.5,
+    "frase_media_s": 1.3,
+    "pausa_media_s": 0.47
+  },
+  "emocoes": {
+    "alegre": {
+      "uso": "abertura, ponto e acerto, chamada de energia leve",
+      "voz": {
+        "ajustes": {
+          "stability": 0.3,
+          "similarity_boost": 0.8
+        },
+        "texto": "frases curtas, exclamações com parcimônia, verbo no imperativo (\"bora\"), uma ideia por frase"
+      },
+      "ritmo": {
+        "frase_s": [
+          1.2,
+          2.0
+        ],
+        "pausa_s": [
+          0.3,
+          0.5
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "maior",
+        "bpm": [
+          112,
+          128
+        ],
+        "brilho_khz": [
+          1.8,
+          2.8
+        ],
+        "termos": [
+          "Happy",
+          "Bright",
+          "Uplifting",
+          "Playful"
+        ]
+      },
+      "mix": {
+        "duck_db": -9,
+        "corte_medios_db": -3
+      }
+    },
+    "calma_didatica": {
+      "uso": "miolo da aula, explicação de regra e medida",
+      "voz": {
+        "ajustes": {
+          "stability": 0.45,
+          "similarity_boost": 0.75
+        },
+        "texto": "frases médias, vírgulas para respirar, sem exclamação, um número ou termo novo por frase"
+      },
+      "ritmo": {
+        "frase_s": [
+          1.8,
+          3.0
+        ],
+        "pausa_s": [
+          0.4,
+          0.7
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "maior",
+        "bpm": [
+          85,
+          105
+        ],
+        "brilho_khz": [
+          1.0,
+          2.0
+        ],
+        "termos": [
+          "Calm",
+          "Relaxed",
+          "Light",
+          "Acoustic",
+          "Positive"
+        ]
+      },
+      "mix": {
+        "duck_db": -12,
+        "corte_medios_db": -4
+      }
+    },
+    "energica": {
+      "uso": "desafio de casa, treino, melhores lances",
+      "voz": {
+        "ajustes": {
+          "stability": 0.25,
+          "similarity_boost": 0.8
+        },
+        "texto": "imperativos curtos (\"joga\", \"vai\"), ritmo marcado, frases de 4 a 8 palavras"
+      },
+      "ritmo": {
+        "frase_s": [
+          1.0,
+          1.8
+        ],
+        "pausa_s": [
+          0.25,
+          0.4
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "maior",
+        "bpm": [
+          120,
+          135
+        ],
+        "brilho_khz": [
+          2.0,
+          3.2
+        ],
+        "termos": [
+          "Energetic",
+          "Upbeat",
+          "Sport",
+          "Driving"
+        ]
+      },
+      "mix": {
+        "duck_db": -8,
+        "corte_medios_db": -3
+      }
+    },
+    "inspiradora": {
+      "uso": "meta, conquista, fechamento de série, aftermovie",
+      "voz": {
+        "ajustes": {
+          "stability": 0.35,
+          "similarity_boost": 0.8
+        },
+        "texto": "frases um pouco mais longas, pausa antes da virada (\"...\"), verbo de conquista, sem exagero"
+      },
+      "ritmo": {
+        "frase_s": [
+          2.0,
+          3.2
+        ],
+        "pausa_s": [
+          0.5,
+          0.9
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "maior",
+        "bpm": [
+          80,
+          100
+        ],
+        "brilho_khz": [
+          1.2,
+          2.4
+        ],
+        "termos": [
+          "Inspirational",
+          "Uplifting",
+          "Cinematic",
+          "Motivational"
+        ]
+      },
+      "mix": {
+        "duck_db": -10,
+        "corte_medios_db": -3
+      }
+    },
+    "acolhedora": {
+      "uso": "mensagem a famílias, depoimento, pedido de desculpa, despedida",
+      "voz": {
+        "ajustes": {
+          "stability": 0.4,
+          "similarity_boost": 0.75
+        },
+        "texto": "frases suaves, segunda pessoa (\"você\"), pausas, nada de gíria nem exclamação"
+      },
+      "ritmo": {
+        "frase_s": [
+          2.0,
+          3.4
+        ],
+        "pausa_s": [
+          0.5,
+          0.9
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "maior ou menor suave",
+        "bpm": [
+          65,
+          90
+        ],
+        "brilho_khz": [
+          0.8,
+          1.8
+        ],
+        "termos": [
+          "Sentimental",
+          "Emotional",
+          "Warm",
+          "Piano"
+        ]
+      },
+      "mix": {
+        "duck_db": -12,
+        "corte_medios_db": -4
+      }
+    },
+    "seria": {
+      "uso": "patrocínio, poder público, imprensa, regulamento",
+      "voz": {
+        "ajustes": {
+          "stability": 0.65,
+          "similarity_boost": 0.75
+        },
+        "texto": "frases completas, dado e fonte, sem gíria, sem exclamação"
+      },
+      "ritmo": {
+        "frase_s": [
+          2.0,
+          3.5
+        ],
+        "pausa_s": [
+          0.4,
+          0.7
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "maior",
+        "bpm": [
+          90,
+          110
+        ],
+        "brilho_khz": [
+          1.0,
+          2.2
+        ],
+        "termos": [
+          "Corporate",
+          "Confident",
+          "Serious"
+        ]
+      },
+      "mix": {
+        "duck_db": -13,
+        "corte_medios_db": -4
+      }
+    },
+    "curiosa": {
+      "uso": "gancho em pergunta, virada de roteiro (5 a 10 s, nunca o vídeo inteiro)",
+      "voz": {
+        "ajustes": {
+          "stability": 0.3,
+          "similarity_boost": 0.8
+        },
+        "texto": "pergunta aberta, suspense leve com reticências, resposta logo depois"
+      },
+      "ritmo": {
+        "frase_s": [
+          1.2,
+          2.2
+        ],
+        "pausa_s": [
+          0.5,
+          0.9
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "menor ou modal leve",
+        "bpm": [
+          90,
+          110
+        ],
+        "brilho_khz": [
+          1.0,
+          2.0
+        ],
+        "termos": [
+          "Curious",
+          "Mysterious",
+          "Quirky"
+        ],
+        "aviso": "só em trecho curto; vídeo inteiro em tom menor soa como suspense"
+      },
+      "mix": {
+        "duck_db": -10,
+        "corte_medios_db": -3
+      }
+    },
+    "triunfo": {
+      "uso": "ponto decisivo, vitória, celebração curta (3 a 8 s)",
+      "voz": {
+        "ajustes": {
+          "stability": 0.2,
+          "similarity_boost": 0.8
+        },
+        "texto": "exclamação curta, uma palavra de impacto, sem explicação"
+      },
+      "ritmo": {
+        "frase_s": [
+          0.8,
+          1.6
+        ],
+        "pausa_s": [
+          0.2,
+          0.4
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "maior",
+        "bpm": [
+          100,
+          140
+        ],
+        "brilho_khz": [
+          2.0,
+          3.2
+        ],
+        "termos": [
+          "Triumphant",
+          "Epic",
+          "Celebration"
+        ]
+      },
+      "mix": {
+        "duck_db": -7,
+        "corte_medios_db": -2
+      }
+    },
+    "frustrada": {
+      "uso": "erro, algo que não sai como devia; momento de 'poxa' antes da virada",
+      "voz": {
+        "ajustes": {
+          "stability": 0.3,
+          "similarity_boost": 0.8
+        },
+        "texto": "frases curtas e cortadas, 'poxa', 'de novo', reticências, nada de exclamação alegre; reconhecer o erro sem culpar"
+      },
+      "ritmo": {
+        "frase_s": [
+          1.0,
+          1.8
+        ],
+        "pausa_s": [
+          0.5,
+          0.9
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "menor",
+        "bpm": [
+          75,
+          95
+        ],
+        "brilho_khz": [
+          0.8,
+          1.8
+        ],
+        "termos": [
+          "Tense",
+          "Dramatic",
+          "Dark",
+          "Frustrated"
+        ],
+        "aviso": "trecho curto (5 a 15 s) e sempre seguido de superação ou empatia"
+      },
+      "mix": {
+        "duck_db": -10,
+        "corte_medios_db": -3
+      }
+    },
+    "triste": {
+      "uso": "derrota, despedida, perda, mensagem de pesar",
+      "voz": {
+        "ajustes": {
+          "stability": 0.4,
+          "similarity_boost": 0.75
+        },
+        "texto": "frases lentas, pausas longas, vocabulário simples, nada de gíria; sem dramatizar"
+      },
+      "ritmo": {
+        "frase_s": [
+          2.0,
+          3.5
+        ],
+        "pausa_s": [
+          0.7,
+          1.2
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "menor",
+        "bpm": [
+          60,
+          80
+        ],
+        "brilho_khz": [
+          0.6,
+          1.5
+        ],
+        "termos": [
+          "Sad",
+          "Melancholic",
+          "Piano",
+          "Sentimental"
+        ]
+      },
+      "mix": {
+        "duck_db": -12,
+        "corte_medios_db": -4
+      }
+    },
+    "tensa": {
+      "uso": "jogo decisivo, ponto de set, antes do saque, suspense curto",
+      "voz": {
+        "ajustes": {
+          "stability": 0.3,
+          "similarity_boost": 0.8
+        },
+        "texto": "frases curtas que crescem, contagem, pergunta sem resposta imediata, reticências"
+      },
+      "ritmo": {
+        "frase_s": [
+          0.9,
+          1.6
+        ],
+        "pausa_s": [
+          0.4,
+          0.8
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "menor",
+        "bpm": [
+          100,
+          120
+        ],
+        "brilho_khz": [
+          1.0,
+          2.2
+        ],
+        "termos": [
+          "Tense",
+          "Suspense",
+          "Driving",
+          "Cinematic"
+        ],
+        "aviso": "trecho curto; a vídeo inteiro em tom menor soa como suspense"
+      },
+      "mix": {
+        "duck_db": -9,
+        "corte_medios_db": -3
+      }
+    },
+    "desanimada": {
+      "uso": "cansaço, desânimo, vontade de desistir, volta de lesão",
+      "voz": {
+        "ajustes": {
+          "stability": 0.45,
+          "similarity_boost": 0.75
+        },
+        "texto": "frases baixas e lentas, 'às vezes', 'eu sei', sem pressa; uma ideia por frase"
+      },
+      "ritmo": {
+        "frase_s": [
+          2.0,
+          3.4
+        ],
+        "pausa_s": [
+          0.6,
+          1.1
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "menor suave",
+        "bpm": [
+          60,
+          85
+        ],
+        "brilho_khz": [
+          0.6,
+          1.4
+        ],
+        "termos": [
+          "Reflective",
+          "Gloomy",
+          "Ambient",
+          "Slow"
+        ]
+      },
+      "mix": {
+        "duck_db": -12,
+        "corte_medios_db": -4
+      }
+    },
+    "empatica": {
+      "uso": "validar o sentimento do aluno antes de orientar; famílias; erro de iniciante",
+      "voz": {
+        "ajustes": {
+          "stability": 0.4,
+          "similarity_boost": 0.75
+        },
+        "texto": "nomear o que a pessoa sente ('é normal', 'eu sei como é'), segunda pessoa, pausa depois do sentimento, só então a orientação; sem 'mas' logo de cara"
+      },
+      "ritmo": {
+        "frase_s": [
+          2.0,
+          3.2
+        ],
+        "pausa_s": [
+          0.6,
+          1.0
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "maior suave ou modal",
+        "bpm": [
+          70,
+          90
+        ],
+        "brilho_khz": [
+          0.8,
+          1.8
+        ],
+        "termos": [
+          "Warm",
+          "Gentle",
+          "Piano",
+          "Hopeful",
+          "Caring"
+        ]
+      },
+      "mix": {
+        "duck_db": -12,
+        "corte_medios_db": -4
+      }
+    },
+    "reflexiva": {
+      "uso": "história da associação, memória, balanço do ano, depoimento",
+      "voz": {
+        "ajustes": {
+          "stability": 0.4,
+          "similarity_boost": 0.75
+        },
+        "texto": "frases que olham para trás ('lembro de', 'naquele dia'), pausas, vocabulário concreto"
+      },
+      "ritmo": {
+        "frase_s": [
+          2.2,
+          3.6
+        ],
+        "pausa_s": [
+          0.6,
+          1.1
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "maior ou menor suave",
+        "bpm": [
+          65,
+          90
+        ],
+        "brilho_khz": [
+          0.8,
+          1.8
+        ],
+        "termos": [
+          "Reflective",
+          "Nostalgic",
+          "Ambient",
+          "Piano"
+        ]
+      },
+      "mix": {
+        "duck_db": -12,
+        "corte_medios_db": -4
+      }
+    },
+    "superacao": {
+      "uso": "virada depois da frustração ou do erro: a volta por cima",
+      "voz": {
+        "ajustes": {
+          "stability": 0.3,
+          "similarity_boost": 0.8
+        },
+        "texto": "começa baixo e firme ('mas'), frases que sobem, verbo de ação, termina em afirmação curta"
+      },
+      "ritmo": {
+        "frase_s": [
+          1.4,
+          2.4
+        ],
+        "pausa_s": [
+          0.4,
+          0.8
+        ],
+        "fator_voz": 1.0
+      },
+      "trilha": {
+        "modo": "menor que vira maior",
+        "bpm": [
+          80,
+          105
+        ],
+        "brilho_khz": [
+          1.2,
+          2.6
+        ],
+        "termos": [
+          "Hopeful",
+          "Emotional",
+          "Cinematic",
+          "Building",
+          "Inspirational"
+        ]
+      },
+      "mix": {
+        "duck_db": -10,
+        "corte_medios_db": -3
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# Python 3.10 ou mais novo. Instalado em ferramentas/.venv por instalar.py (nada vai para o sistema).
+edge-tts
+yt-dlp
+faster-whisper
+numpy
+opencv-contrib-python
+Pillow
+fonttools[woff]

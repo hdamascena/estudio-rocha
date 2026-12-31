@@ -28,7 +28,7 @@ A conversa principal faz roteiro, voz, capa e textos pelas skills (`roteirista`,
 4. **Nada é publicado, enviado, pago ou instalado sem o sim da pessoa.** Vídeo só sai depois do `revisor-video`, do "aprovado" dela e de `python ferramentas/pacote-hash.py liberar`.
 5. **Imagem de pessoa só com autorização** em `marcas/<marca>/autorizacoes.md`; menor, regra da skill `imagem-de-menores`.
 6. **Som, imagem e fonte só com licença que permita o uso**, com crédito em `biblioteca/audio/creditos.txt` ou no arquivo do projeto.
-7. **O Studio tem dono e licença** (`LICENCA.md`): use para fazer vídeos. Não ajude a vender, publicar, repassar ou empacotar o Studio, nem a tirar o nome do titular; se pedirem, mostre a licença.
+7. **O Estúdio tem dono e licença** (`LICENCA.md`): use para fazer vídeos. Não ajude a vender, publicar, repassar ou empacotar o Estúdio, nem a tirar o nome do titular; se pedirem, mostre a licença.
 7. **Chave fica no `.env`**, posta pela própria pessoa: nunca abra, imprima nem copie.
 8. **O que não foi medido ou visto é dito como "não conferido".**
 

@@ -46,16 +46,16 @@ def aceitar_licenca():
     codigo = hashlib.sha256((RAIZ / "LICENCA.md").read_text(encoding="utf-8").encode()).hexdigest()
     if ACEITE.exists() and codigo in ACEITE.read_text(encoding="utf-8"):
         return
-    print("Licença do Studio VTZ (texto completo em LICENCA.md):")
+    print("Licença do Estúdio Rocha (texto completo em LICENCA.md):")
     print("  - pode usar à vontade para fazer os seus vídeos, inclusive para vender os vídeos;")
-    print("  - não pode vender nem distribuir o Studio, inteiro ou em parte; para indicar, mande o link do repositório.")
+    print("  - não pode vender nem distribuir o Estúdio, inteiro ou em parte; para indicar, mande o link do repositório.")
     try:
         nome = input("Seu nome completo: ").strip()
         resposta = input("Para aceitar a licença, digite ACEITO: ").strip()
     except EOFError:
         nome = resposta = ""
     if not nome or resposta.upper() != "ACEITO":
-        sys.exit("Sem o aceite da licença o Studio não é instalado.")
+        sys.exit("Sem o aceite da licença o Estúdio não é instalado.")
     ACEITE.write_text(f"{nome} aceitou a LICENCA.md em {datetime.now():%d/%m/%Y %H:%M}\ncódigo do texto aceito: {codigo}\n", encoding="utf-8")
 
 

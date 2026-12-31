@@ -4,7 +4,7 @@ Um estúdio de vídeo que roda no Claude Code. Você diz o assunto; ele pesquisa
 
 ## Instalar
 1. Tenha o [Claude Code](https://claude.com/claude-code) com uma conta que o inclua, [Python](https://www.python.org/downloads/) 3.10 ou mais novo, [Node.js](https://nodejs.org) e [FFmpeg](https://ffmpeg.org/download.html). O instalador diz o que falta e como instalar.
-2. Baixe o Studio: botão verde **Code**, **Download ZIP**, e extraia onde os seus vídeos vão morar. Quem usa Git: `git clone https://github.com/hdamascena/studio-vtz`.
+2. [Baixe o Studio](https://github.com/hdamascena/studio-vtz/zipball/main) e extraia onde os seus vídeos vão morar. Quem usa Git: `git clone https://github.com/hdamascena/studio-vtz`.
 3. No Windows, abra `INSTALAR.bat`. No macOS e no Linux, `python3 instalar.py`.
 4. Leia e aceite a licença, e responda à entrevista. Tenha à mão **de 3 a 6 links de vídeos que você gostaria de ter feito** e, se já existir, o logo e as cores da sua marca.
 
